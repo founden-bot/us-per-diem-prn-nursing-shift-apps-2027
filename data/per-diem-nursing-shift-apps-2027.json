@@ -1,0 +1,175 @@
+{
+  "generated_on": "2026-12-25",
+  "live_directory": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027",
+  "live_prn_jobs": "https://nursingjobs.now/prn-jobs?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027",
+  "platforms": [
+    {
+      "slug": "healthtrust-workforce-solutions",
+      "platform_name": "HealthTrust Workforce Solutions",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "As HCA Healthcare's staffing arm, HealthTrust Workforce Solutions fills per diem and travel shifts for nurses, CNAs, and techs at HCA hospitals.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "nursa",
+      "platform_name": "Nursa",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "Nursa lets nurses, CNAs, and other clinicians claim per diem shifts at local hospitals and care facilities.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "nurseregistry",
+      "platform_name": "NurseRegistry",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "NurseRegistry is a per diem platform connecting licensed nurses in California and Florida with hospital and care-facility shifts.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "allshifts",
+      "platform_name": "AllShifts",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "Developed by All American Healthcare Services, AllShifts is a mobile app for nurses and CNAs to claim per diem shifts.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "carerev",
+      "platform_name": "CareRev",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "CareRev offers a per diem shift platform where nurses and healthcare techs book open shifts at local hospitals.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "clipboard-health",
+      "platform_name": "Clipboard Health",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "Clipboard Health lets nurses and CNAs pick up per diem shifts at local hospitals and nursing homes with fast payouts.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "directshifts",
+      "platform_name": "DirectShifts",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "DirectShifts connects clinicians and healthcare facilities on a marketplace for per diem shifts.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "eshyft",
+      "platform_name": "ESHYFT",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "ESHYFT connects nurses and CNAs to per diem shifts at long-term care facilities.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "gale-healthcare-solutions",
+      "platform_name": "Gale Healthcare Solutions",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "Gale Healthcare Solutions operates a per diem shift app serving nurses and CNAs across facilities in multiple states.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "instawork",
+      "platform_name": "Instawork",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "Instawork is an on-demand shift app connecting hourly workers primarily with warehouse, event, and hospitality shifts.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "intelycare",
+      "platform_name": "IntelyCare",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "IntelyCare hires nurses and CNAs as W-2 employees so they can schedule per diem shifts at nearby care facilities.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "kare",
+      "platform_name": "KARE",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "KARE is a shift-booking platform connecting nurses and CNAs with per diem work in senior living and long-term care.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "medely",
+      "platform_name": "Medely",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "Medely connects nurses, techs, and allied clinicians to per diem shifts and contract assignments at hospitals and outpatient clinics.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "nurse-io",
+      "platform_name": "Nurse.io",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "The Nurse.io domain name is currently offered for sale.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "nursedash",
+      "platform_name": "NurseDash",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "NurseDash operates a multi-state mobile app connecting nurses, CNAs, and clinical techs with per diem shifts at local facilities.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "qwick",
+      "platform_name": "Qwick",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "Qwick connects hospitality workers with flexible on-demand shifts.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "shiftkey",
+      "platform_name": "ShiftKey",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "ShiftKey operates a marketplace where nurses and CNAs schedule per diem shifts at nearby healthcare facilities.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "shiftmed",
+      "platform_name": "ShiftMed",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "ShiftMed brings nurses and CNAs onto its W-2 payroll to schedule flexible shifts at nearby care facilities.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "shiftpixy",
+      "platform_name": "ShiftPixy",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "ShiftPixy provides payroll and shift-staffing software for hourly employers.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "snapnurse",
+      "platform_name": "SnapCare (SnapNurse)",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "Now part of SnapCare, SnapNurse is a rapid-response platform for per diem and crisis nursing shifts.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "switch-healthcare",
+      "platform_name": "Switch",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "Switch provides a mobile app connecting nurses and direct care workers with per diem shifts.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "wonolo",
+      "platform_name": "Wonolo",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "Wonolo is a mobile staffing marketplace for hourly shift work and gig assignments.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "workwhile",
+      "platform_name": "WorkWhile",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "WorkWhile is a mobile platform matching workers to hourly shift opportunities.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    },
+    {
+      "slug": "connectrn",
+      "platform_name": "connectRN",
+      "category": "Per-Diem / PRN Nursing Shift App",
+      "overview": "connectRN combines a per diem shift marketplace and professional community tailored to nurses and CNAs.",
+      "nursingjobs_directory_url": "https://nursingjobs.now/per-diem-nursing-apps?utm_source=github&utm_medium=open_dataset&utm_campaign=prn-shifts-2027"
+    }
+  ]
+}
